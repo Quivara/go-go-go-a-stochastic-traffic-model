@@ -1,0 +1,95 @@
+.st-key-console :is(.st-key-screen_intro_forward, .st-key-screen_boot_forward) {
+  justify-content: safe center;
+}
+
+.intro-title {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: var(--ink);
+  font: 850 clamp(2rem, 7vw, 4rem)/1.04 var(--body);
+  letter-spacing: -.045em;
+  text-shadow: 2px 2px 0 var(--pink);
+}
+
+.st-key-console .st-key-power_on {
+  width: min(100%, 218px);
+  align-self: center;
+}
+
+.st-key-console .st-key-power_on [data-testid="stButton"] button {
+  min-height: 64px;
+  justify-content: center;
+  gap: 12px;
+  padding: 9px 16px;
+  border: 2px solid #102f36;
+  border-radius: 12px;
+  color: var(--paper);
+  background: linear-gradient(180deg, #38646b, #23464b 58%, #1c3c43);
+  box-shadow: 0 6px 0 #102f36, 0 9px 14px #17323830, inset 0 1px 0 #ffffff45;
+}
+
+.st-key-console .st-key-power_on [data-testid="stButton"] button p {
+  font: 800 .8rem/1.15 var(--body);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.st-key-console .st-key-power_on [data-testid="stButton"] button::before {
+  content: "";
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border: 1px solid #b2e1d2;
+  border-radius: 50%;
+  color: #173238;
+  background: linear-gradient(180deg, #bce4d7, #74c4b6);
+  box-shadow: 0 0 0 2px #112f36, 0 0 10px #83dac479;
+  font: 800 1.2rem/1 var(--body);
+}
+
+@media (hover: hover) {
+  .st-key-console .st-key-power_on [data-testid="stButton"] button:hover:not(:disabled) {
+    background: linear-gradient(180deg, #426f75, #2b5157 58%, #22454b);
+    transform: translateY(-1px);
+    box-shadow: 0 7px 0 #102f36, 0 10px 15px #17323835, inset 0 1px 0 #ffffff45;
+  }
+}
+
+.st-key-console .st-key-power_on [data-testid="stButton"] button:active:not(:disabled) {
+  transform: translateY(5px);
+  box-shadow: 0 1px 0 #102f36, inset 0 2px 5px #102f3655;
+}
+
+.intro-loading {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  height: clamp(170px, 45dvh, 350px);
+  padding: clamp(14px, 3vw, 28px);
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 9px;
+  background: repeating-linear-gradient(transparent 0 3px, #17323825 3px 4px),
+              linear-gradient(165deg, #17353e, #2b555e);
+}
+
+.st-key-console .intro-loading p {
+  margin: 0;
+  color: var(--paper);
+  font: 700 clamp(1rem, 2.8vw, 1.5rem)/1.2 var(--body);
+}
+
+.intro-portrait {
+  position: absolute;
+  bottom: 2%;
+  left: 0;
+  width: clamp(125px, 34vw, 280px);
+  max-height: 82%;
+  object-fit: contain;
+  transform: translateX(-100%);
+}
+
