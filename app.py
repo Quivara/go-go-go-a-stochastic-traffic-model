@@ -256,10 +256,12 @@ def heading(title):
 
 
 def console_header():
+    flag = b64encode((ASSETS / "flag.png").read_bytes()).decode("ascii")
     st.html(
         '<div class="console-header"><div class="console-brand">'
-        '<i class="road-icon" aria-hidden="true"></i>GO! GO! GO?'
-        '</div></div>'
+        f'<img src="data:image/png;base64,{flag}" alt="" '
+        'style="width:28px;height:28px;object-fit:contain;">'
+        'GO! GO! GO?</div></div>'
     )
 
 
@@ -774,8 +776,7 @@ with st.container(key="console"):
         if ss.step > 0:
             render_step_tracker()
         render()
-    st.html('<div class="console-footer"><i class="power-light" aria-hidden="true"></i>'
-            '<div>GO! GO! GO? A Traffic Simulator</div><i class="vents" aria-hidden="true"></i></div>')
+    st.html('<div class="console-footer"><i class="power-light" aria-hidden="true"></i></div>')
 render_utility_controls()
 traffic_ui(
     key="traffic_ui",

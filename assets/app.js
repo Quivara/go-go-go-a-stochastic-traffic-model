@@ -16,7 +16,7 @@ function installAudio() {
 
   const players = new Map();
   const seenEvents = new Set();
-  let unlocked = false;
+  let unlocked = navigator.userActivation?.hasBeenActive ?? false;
   let narration;
   let pendingWelcome;
   let musicMuted = false;
@@ -107,6 +107,7 @@ function installAudio() {
   function syncCues() {
     syncMusicToggle();
     if (!unlocked) return;
+    if (!musicMuted && !players.has("bgmusic")) startMusic();
     const cues = [...document.querySelectorAll(cueSelector)];
     if (narration && narration.cue.dataset.trafficSound !== "monkesound" &&
         !cues.some((cue) => cue.dataset.trafficEvent === narration.cue.dataset.trafficEvent)) {
@@ -169,6 +170,7 @@ function installAudio() {
   observer.observe(document.body, {
     childList: true, subtree: true, attributes: true, attributeFilter: ["data-traffic-event", "src"],
   });
+  syncCues();
 }
 
 let guideInstalled = false;
