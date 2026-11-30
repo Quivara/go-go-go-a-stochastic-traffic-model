@@ -2,6 +2,51 @@
 
 Compare two driving routes by simulating how much time you might spend driving and waiting at traffic lights and stop signs. Use the built-in sample routes, enter your own, or look up two routes with the same start and destination.
 
+**Live demo:** [Open the traffic simulator](https://go-go-go-a-stochastic-traffic-model.streamlit.app/)
+
+<!-- traffic-screenshots:start -->
+## Screenshots
+
+Captured from the application using its built-in sample routes.
+
+### Welcome screen
+
+![Welcome screen](docs/screenshots/01-welcome.png)
+
+The game-inspired welcome screen.
+
+### Route comparison inputs
+
+![Route comparison inputs](docs/screenshots/02-trip-inputs.png)
+
+Two built-in sample routes with distance, speed, and traffic control counts.
+
+### Simulation settings
+
+![Simulation settings](docs/screenshots/03-simulation-settings.png)
+
+Wait probabilities and the number of simulated trips.
+
+### Time spread
+
+![Time spread](docs/screenshots/04-time-spread.png)
+
+Simulated travel time distributions and route averages.
+
+### Trip breakdown
+
+![Trip breakdown](docs/screenshots/05-trip-breakdown.png)
+
+Driving time, waiting time, and summary statistics.
+
+### Speed changes
+
+![Speed changes](docs/screenshots/06-speed-changes.png)
+
+Sensitivity of Option A to changes in assumed driving speed.
+
+<!-- traffic-screenshots:end -->
+
 ## Run locally
 
 Open the project folder in VS Code and run these commands in its terminal. Python 3.12 is the tested version.
