@@ -95,6 +95,6 @@ python -m unittest models.test_traffic_model models.test_adapters
 
 To check the live map services, run `python -m models.test_map` with an internet connection.
 
-## Map data
+## Map data 
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Place search uses Photon/Komoot and routing uses FOSSGIS. The app uses the bundled SQLite database to look up candidate traffic lights and stop signs in the Philippines.
